@@ -22,7 +22,7 @@ See `infra/config/bootstrap.json`.
 
 ```json
 {
-  "repository": "gardusi-gustavo/stocks",
+  "repository": "organization-oss/stocks",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
